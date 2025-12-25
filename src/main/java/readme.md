@@ -4,3 +4,7 @@
  - amount를 private로 만들기
  - ~~Dollar의 side Effect~~
  - Money의 반올림
+ - ~~equals()~~
+ - hashCode()
+ - equals null
+ - equals object
